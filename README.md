@@ -1,0 +1,1 @@
+Scans a directory glob from a git hook to prune stale temp files, printing key=value stats and supporting -n for dry runs.
